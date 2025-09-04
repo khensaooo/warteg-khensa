@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>warteg khensa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <script>
+ 
+
+  // Saat tombol diklik, buka scroll dan scroll ke produk
+  document.querySelector(".button").addEventListener("click", function (e) {
+    e.preventDefault(); // Hindari reload
+    document.body.classList.remove("lock-scroll"); // Buka scroll
+    document.querySelector("#produk").scrollIntoView({ behavior: "smooth" }); // Scroll ke produk
+  });
+</script>
+ 
+    <header>
+      
+      
+      <div class="logo">warteg khensa</div>
+     
+    </header>
+
+    <main class="index">
+      <div class="overlay"></div>
+      <h1>Selamat datang di warteg khensa</h1>
+      <h2>Masa depan perut anda dimulai di sini.</h2>
+      <p>
+       Warteg Khensa adalah tempat makan online yang menyajikan masakan rumahan khas Indonesia dengan tampilan web premium ala Khensa. Pengunjung bisa memilih menu favorit, melihat detail makanan, dan melakukan pemesanan dengan mudah lewat fitur pencarian cepat dan navigasi yang simpel. Desain login page yang clean dan kotak di tengah, serta footer yang terhubung ke profil dan home, membuat pengalaman pengguna makin nyaman dan berkelas. Cocok untuk kamu yang ingin makan enak, hemat, dan tetap tampil stylish.
+
+      </p>
+     <a href="#produk" class="button">Beli Sekarang</a>
+    </main>
+
+<div class="card-container" id="produk">
+  <!-- Baris 1 -->
+  <div class="card">
+    <img src="nasi goreng.jpeg" alt="Nasi Goreng" />
+    <section>
+      <h3>Nasi Goreng</h3>
+      <p>Rp 15.000</p>
+    </section>
+    
+<button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="mie ayam.jpeg" alt="Mie Ayam" />
+    <section>
+      <h3>Mie Ayam</h3>
+      <p>Rp 12.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="bakso.jpeg" alt="Bakso" />
+    <section>
+      <h3>Bakso</h3>
+      <p>Rp 15.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="sate.jpeg" alt="Sate Ayam" />
+    <section>
+      <h3>Sate Ayam</h3>
+      <p>Rp 20.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="ayam goreng.jpeg" alt="Ayam Goreng" />
+    <section>
+      <h3>Ayam Goreng</h3>
+      <p>Rp 18.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <!-- Baris 2 -->
+  <div class="card">
+    <img src="pecel lele.jpeg" alt="Pecel Lele" />
+    <section>
+      <h3>Pecel Lele</h3>
+      <p>Rp 17.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="soto.jpeg" alt="Soto Ayam" />
+    <section>
+      <h3>Soto Ayam</h3>
+      <p>Rp 14.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="gado gado.jpeg" alt="Gado-Gado" />
+    <section>
+      <h3>Gado-Gado</h3>
+      <p>Rp 13.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="rawon.jpeg" alt="rawon" />
+    <section>
+      <h3>Rawon</h3>
+      <p>Rp 20.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="sop buntut.jpeg" alt="Sop Buntut" />
+    <section>
+      <h3>Sop Buntut</h3>
+      <p>Rp 30.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <!-- Baris 3 -->
+  <div class="card">
+    <img src="rendang.jpeg" alt="Rendang" />
+    <section>
+      <h3>Rendang</h3>
+      <p>Rp 25.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="lontong sayur.jpeg" alt="Lontong Sayur" />
+    <section>
+      <h3>Lontong Sayur</h3>
+      <p>Rp 12.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="ayam goreng.jpeg" alt="Ayam Bakar" />
+    <section>
+      <h3>Ayam Bakar</h3>
+      <p>Rp 19.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="tahu get.jpeg" alt="Tahu Gejrot" />
+    <section>
+      <h3>Tahu Gejrot</h3>
+      <p>Rp 8.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="pempek.jpeg" alt="Pempek" />
+    <section>
+      <h3>Pempek</h3>
+      <p>Rp 15.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <!-- Baris 4 -->
+  <div class="card">
+    <img src="ketoprak.jpeg" alt="Ketoprak" />
+    <section>
+      <h3>Ketoprak</h3>
+      <p>Rp 10.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="bubur ayam.jpeg" alt="Bubur Ayam" />
+    <section>
+      <h3>Bubur Ayam</h3>
+      <p>Rp 10.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="nasi goreng.jpeg" alt="Nasi Padang" />
+    <section>
+      <h3>Nasi Padang</h3>
+      <p>Rp 20.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="mie goyeng.jpeg" alt="Mie Goreng" />
+    <section>
+      <h3>Mie Goreng</h3>
+      <p>Rp 13.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="soto1.jpeg" alt="Soto Betawi" />
+    <section>
+      <h3>Soto Betawi</h3>
+      <p>Rp 18.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <!-- Baris 5 -->
+  <div class="card">
+    <img src="baksi.jpeg" alt="Bakmi" />
+    <section>
+      <h3>Bakmi</h3>
+      <p>Rp 14.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="marbabak.jpeg" alt="Martabak" />
+    <section>
+      <h3>Martabak</h3>
+      <p>Rp 20.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="cedol.jpeg" alt="Es Cendol" />
+    <section>
+      <h3>Es Cendol</h3>
+      <p>Rp 8.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="rujak.jpeg" alt="Rujak" />
+    <section>
+      <h3>Rujak</h3>
+      <p>Rp 10.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+  <div class="card">
+    <img src="pisang.jpeg" alt="Pisang Goreng" />
+    <section>
+      <h3>Pisang Goreng</h3>
+      <p>Rp 7.000</p>
+    </section>
+    <button class="beli-card">Beli Sekarang</button>
+  </div>
+</div>
+    </div>
+    <!-- Modal Layer -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <img id="modal-img" src="" alt="Gambar Makanan" />
+    <h2 id="modal-nama">Nama Produk</h2>
+    <p id="modal-keterangan">Keterangan produk akan muncul di sini.</p>
+    <p id="modal-harga">Harga: Rp 0</p>
+    <button id="modal-beli">Beli Sekarang</button>
+    <button id="modal-close">Tutup</button>
+  </div>
+</div>
+<script>
+document.querySelectorAll(".beli-card").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const card = this.parentElement;
+    const nama = card.querySelector("h3").textContent;
+    const harga = card.querySelector("p").textContent;
+    const gambar = card.querySelector("img").getAttribute("src");
+    const keterangan = "Makanan khas Warteg Khensa, enak dan bergizi."; // Bisa kamu custom per produk
+
+    // Isi modal
+    document.getElementById("modal-nama").textContent = nama;
+    document.getElementById("modal-harga").textContent = "Harga: " + harga;
+    document.getElementById("modal-keterangan").textContent = keterangan;
+    document.getElementById("modal-img").setAttribute("src", gambar);
+
+    // Tampilkan modal
+    document.getElementById("modal").style.display = "flex";
+  });
+});
+
+// Tombol tutup
+document.getElementById("modal-close").addEventListener("click", function () {
+  document.getElementById("modal").style.display = "none";
+});
+
+// Tombol beli
+document.getElementById("modal-beli").addEventListener("click", function () {
+  alert("Pesanan kamu sudah dicatat. Terima kasih!");
+  document.getElementById("modal").style.display = "none";
+});
+</script>
+    
+
+    <footer>
+      <div class="footer-content">
+       warteg khensa - Temukan menu terbaik di sini!
+      </div>
+      <div class="footer-links">
+        <a href="#about">Tentang Kami</a>
+        <a href="#services">Layanan</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><span>🌐</span></a>
+        <a href="#"><span>📷</span></a>
+        <a href="#"><span>📘</span></a>
+      </div>
+      <div class="footer-copyright">budak shop.</div>
+    </footer>
+  </body>
+</html>
